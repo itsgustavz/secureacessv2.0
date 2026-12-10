@@ -37,7 +37,7 @@ O projeto simula um sistema de login com diferentes níveis de permissão, ofere
 
 2. Entre na pasta do projeto:
    ```bash
-   cd secureacess
+   cd secureacessv2.0
    ```
 
 3. Execute o programa:
