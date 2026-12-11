@@ -33,7 +33,7 @@ if usuario == usuario_admin and senha == senha_admin:
 [ 3 ] Configurações do sistema
 [ 4 ] Informações da conta''')
     print('')
-    opcao = int(input('Selecione uma opção: '))
+    opcao = (input('Selecione uma opção: '))
     if opcao == 1:
         print('[+] GERENCIAMENTO DE USUÁRIOS')
         print('')
@@ -102,4 +102,4 @@ elif usuario != usuario_admin and senha != senha_admin:
 print('=' *40)
 print('SECUREACESSv2.0')
 print('SESSÃO ENCERRADA.')
-print('=' *40)        
+print('=' *40)       
