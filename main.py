@@ -33,27 +33,27 @@ if usuario == usuario_admin and senha == senha_admin:
 [ 3 ] Configurações do sistema
 [ 4 ] Informações da conta''')
     print('')
-    opcao = (input('Selecione uma opção: '))
-    if opcao == 1:
+    opcao = int((input('Selecione uma opção: ')))
+    if opcao == 1 :
         print('[+] GERENCIAMENTO DE USUÁRIOS')
         print('')
         time.sleep(2)
         print('Função indisponível no momento.')
         print('Modulo em desenvolvimento')
-    elif opcao == 2:
+    elif opcao == 2 :
         print('[+] RELATÓRIOS DO SISTEMA')
         print('')
         time.sleep(2)
         print('Status: Operacional')
         print('Sistema de autenticação: ativo')
         print('Nível de segurança: Administrador')
-    elif opcao == 3:
+    elif opcao == 3 :
         print('[+] CONFIGURAÇÕES DO SISTEMA')
         print('')
         time.sleep(2)
         print('Configurações gerais do sistema')
         print('Módulo em desenvolvimento')
-    elif opcao == 4:
+    elif opcao == 4 :
         print('[+] INFORMAÇÕES DA CONTA')
         print('')
         time.sleep(2)
@@ -76,20 +76,20 @@ elif usuario != usuario_admin and senha != senha_admin:
 [ 3 ] Informações da conta''')
     print('')
     opcao = int(input('Selecione uma opção: '))
-    if opcao == 1:
+    if opcao == 1 :
         print('[+] INFORMAÇÕES PÚBLICAS')
         print('')
         time.sleep(2)
         print('Bem-vindo ao SecureAcessv2.0!')
         print('Você possui acesso limitado ao sistema.')
-    elif opcao == 2:
+    elif opcao == 2 :
         print('[+] SOBRE O SISTEMA')
         print('')
         time.sleep(2)
         print('SecureAcessv2.0')
         print('Sistema de controle de acesso.')
         print('Desenvolvido em Python por Gustavo Santiago.')
-    elif opcao == 3:
+    elif opcao == 3 :
         print('[+] INFORMAÇÕES DA CONTA')
         print('')
         time.sleep(2)
